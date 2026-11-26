@@ -1,0 +1,4 @@
+# MicLive
+Static, dependency-free microphone monitor. Deploy the extracted folder with `npx vercel --prod` (or import it into Vercel as an Other framework project). No environment variables required. For local testing run `python3 -m http.server 8080` and open http://localhost:8080.
+
+Connect your earphones, start microphone, grant permission, stop and select the earphone microphone, choose the built-in speaker if exposed, then start again. Begin at low volume. Independent input/output routing is controlled by browser and OS, especially on mobile and Bluetooth. No audio is recorded or uploaded. The optional echo cancellation can distort singing; switch off only at low volume with adequate physical separation. The compressor is not a guarantee against feedback. Stop immediately if squealing occurs.
